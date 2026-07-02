@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-  Modern, akıcı ve yüksek performanslı web arayüzleri inşa ediyorum.
+ I build modern, fluid, and high-performance web interfaces.
 </p>
 
 <br/>
