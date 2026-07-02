@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Geist&weight=600&size=32&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Hi+there,+I'm+Ömer+Kor+👋;Building+Premium+Web+Experiences;Frontend+Developer+%26+UI%2FUX+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Geist&weight=600&size=32&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Hi+there,+I'm+%C3%96mer+Kor;Building+Premium+Web+Experiences;Frontend+Developer" alt="Typing SVG" />
 </div>
 
 <p align="center">
@@ -21,17 +21,17 @@
 ### 📊 Developer Dashboard
 
 <div align="center">
-  <!-- Top Languages Chart (Pasta Grafik Tarzı) -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=omerkor101&layout=compact&theme=tokyonight&hide_border=true&title_color=6366f1" height="200" alt="Top Languages"/>
+  <!-- Top Languages Chart -->
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=omerkor101&layout=compact&theme=tokyonight&hide_border=true&title_color=6366f1" height="195" alt="Top Languages"/>
   
-  <!-- GitHub Stats Card (İstatistik Kartı) -->
-  <img src="https://github-readme-stats.vercel.app/api?username=omerkor101&show_icons=true&theme=tokyonight&hide_border=true&title_color=6366f1&count_private=true" height="200" alt="GitHub Stats"/>
+  <!-- GitHub Stats Card -->
+  <img src="https://github-readme-stats.vercel.app/api?username=omerkor101&show_icons=true&theme=tokyonight&hide_border=true&title_color=6366f1" height="195" alt="GitHub Stats"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <!-- Streak Card (Seri Kartı) -->
+  <!-- Streak Card -->
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=omerkor101&theme=tokyonight&hide_border=true&fire=6366f1&ring=6366f1" alt="GitHub Streak"/>
 </div>
 
