@@ -18,17 +18,7 @@
 
 <br/>
 
-### 📊 Developer Dashboard
 
-<div align="center">
-  <!-- Top Languages Chart -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=omerkor101&layout=compact&theme=tokyonight&hide_border=true&title_color=6366f1" height="195" alt="Top Languages"/>
-  
-  <!-- GitHub Stats Card -->
-  <img src="https://github-readme-stats.vercel.app/api?username=omerkor101&show_icons=true&theme=tokyonight&hide_border=true&title_color=6366f1" height="195" alt="GitHub Stats"/>
-</div>
-
-<br/>
 
 <div align="center">
   <!-- Streak Card -->
